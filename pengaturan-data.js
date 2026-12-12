@@ -133,10 +133,10 @@ var PROJECTS = [
     category: "Trap",
     ytId: "hjkSPagW-is",
     date: "2026-10-04",
-    fileSize: "3,17 MB",
+    fileSize: "7,6 MB",
     fileType: "ZIP",
     unlockViews: 500,
     manualViews: 0,
-    downloadUrl: ""
+    downloadUrl: "https://sub4unlock.co/Dlwwibm4"
 }
 ];
