@@ -105,6 +105,7 @@ var PROJECTS = [
     name: "TRAP PALESTINE - ATOUNA EL TOUFOULE_TOMYEKA-RMX",
     fileName: "TRAP PALESTINE - ATOUNA EL TOUFOULE_TOMYEKA-RMX.zip",
     category: "Arabic",
+    category: "Trap",
     ytId: "VoxFZnajeaQ",
     date: "2026-07-14",
     fileSize: "10,0 MB",
