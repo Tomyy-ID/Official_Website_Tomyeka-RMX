@@ -11,7 +11,7 @@ var SITE = {
   // Nomor WhatsApp Business, format internasional tanpa + dan tanpa spasi. Contoh: 6281234567890
   waNumber: "6288980517964",
   youtubeChannel: "https://www.youtube.com/@TomyEkaRMX",   // GANTI dengan link channel asli
-  instagram: "",
+  instagram: "https://www.instagram.com/tomy_eka_rmx/",
   tiktok: "",
   email: "ekaardianto4565@gmail.com",
   // API key YouTube Data v3 (opsional).
